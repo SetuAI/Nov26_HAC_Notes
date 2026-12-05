@@ -5,3 +5,5 @@ langchain-core
 streamlit
 pydantic
 python-dotenv
+langchain-text-splitters
+pypdf
