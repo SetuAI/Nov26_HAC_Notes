@@ -7,3 +7,4 @@ pydantic
 python-dotenv
 langchain-text-splitters
 pypdf
+langchain-chroma
