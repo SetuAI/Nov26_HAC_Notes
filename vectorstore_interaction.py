@@ -1,5 +1,4 @@
-# ===================================================================================
-# FILE PATH : Nov26_HAC_Langchain/app_retrieval_streamlit.py
+
 # ===================================================================================
 # PURPOSE
 #   A Streamlit web page where a user types a question about the GPT-1 paper.
@@ -217,7 +216,7 @@ if search_clicked:
     # Heading above the results.
 
     for rank, (doc, distance) in enumerate(results_distance, start=1):
-        # Loop over each returned chunk. rank starts at 1 for the best match.
+        # Loop over each returned chunk. rank startas at 1 for the best match.
 
         relevance = relevance_by_id.get(doc.id)
         # Look up this chunk's relevance score using its id.

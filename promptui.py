@@ -2,7 +2,7 @@
 Prompt Template : 
 
 pip install streamlit
-to execute : streamlit run langchain_101/promptui.py
+to execute : streamlit run promptui.py
 
 '''
 

@@ -35,7 +35,7 @@ length_input = st.selectbox("Select the explanation length: ", ["Short (1-2 para
 template_json = load_prompt("prompt_template.json")
 
 if st.button("Play"):
-    chain = template_json | model
+    chain = template_json | model # creating a chain |
     
     result = chain.invoke({
         "paper_input": paper_input,

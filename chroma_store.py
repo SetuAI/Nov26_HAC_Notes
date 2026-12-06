@@ -17,6 +17,8 @@ load_dotenv(override=True)
 PDF_PATH = "/Volumes/Work/Nov26_HAC_Langchain/gpt-1paper.pdf"
 DB_DIR = "./first_chroma_db"
 COLLECTION = "gpt-1-paper"
+CHUNK_SIZE = 1000
+CHUNK_OVERLAP = 200
 
 # create a loader object 
 loader = PyPDFLoader(PDF_PATH)
@@ -34,8 +36,8 @@ print("="* 50)
 print("Chunking process started ......")
 
 text_splitter = RecursiveCharacterTextSplitter(
-    chunk_size = 300,
-    chunk_overlap = 120
+    chunk_size = CHUNK_SIZE,
+    chunk_overlap = CHUNK_OVERLAP
 )
 
 # apply the text splitter to the document object
